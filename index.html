@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EVPP 112 — Element & Compound Sign-Up</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Element / Compound Sign-Up</h1>
+  <p class="subtitle">
+    Pick your <strong>core element</strong> below, then claim one focus substance
+    (the element itself, or a compound containing it) that you and your partner will
+    research for all four parts of the assignment. Once a slot is claimed, it disappears
+    for everyone else — first come, first served.
+  </p>
+  <p class="status" id="connection-status">Connecting…</p>
+</header>
+
+<main id="element-grid">
+  <!-- Element cards are injected here by app.js -->
+</main>
+
+<div class="modal-backdrop" id="modal-backdrop">
+  <div class="modal" role="dialog" aria-modal="true">
+    <h2 id="modal-title">Claim this slot</h2>
+    <p id="modal-slot-label"></p>
+    <label for="name1">Your name</label>
+    <input type="text" id="name1" placeholder="e.g. Jordan Lee" />
+    <label for="name2">Partner's name (leave blank if working solo)</label>
+    <input type="text" id="name2" placeholder="e.g. Priya Shah" />
+    <p class="modal-error" id="modal-error"></p>
+    <div class="modal-actions">
+      <button id="modal-cancel" class="btn secondary">Cancel</button>
+      <button id="modal-confirm" class="btn primary">Confirm Claim</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Trouble claiming a slot, or need to make a change? Email your instructor — do not
+  try to re-claim someone else's slot.</p>
+</footer>
+
+<script type="module" src="firebase-config.js"></script>
+<script type="module" src="data.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
